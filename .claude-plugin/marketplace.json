@@ -1,0 +1,11 @@
+{
+  "name": "flortizer",
+  "owner": { "name": "zireumareugso" },
+  "plugins": [
+    {
+      "name": "flortizer",
+      "source": "./",
+      "description": "Bir kadınla konuşma rehberi: DM, story, flört uygulaması ve yüz yüze tanışma için araştırmaya dayalı mesaj önerileri."
+    }
+  ]
+}
