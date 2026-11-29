@@ -1,11 +1,14 @@
 {
   "name": "flortizer",
-  "owner": { "name": "zireumareugso" },
+  "owner": {
+    "name": "zireumareugso"
+  },
   "plugins": [
     {
       "name": "flortizer",
       "source": "./",
-      "description": "Bir kadınla konuşma rehberi: DM, story, flört uygulaması ve yüz yüze tanışma için araştırmaya dayalı mesaj önerileri."
+      "description": "A guide for talking to a woman: research-based message ideas for DMs, story replies, dating apps and meeting in person.",
+      "version": "3.0.0"
     }
   ]
 }

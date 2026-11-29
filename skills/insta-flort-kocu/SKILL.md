@@ -1,99 +1,111 @@
 ---
 name: "flortızer"
-description: "Bir kadınla konuşma rehberi: Instagram DM, story, profil, flört uygulaması ya da yüz yüze tanışma için ne yazılacağını, nasıl açılıp nasıl ilerleneceğini 1945 sonrası dil, edebiyat, psikoloji, sosyoloji ve biyoloji araştırmalarına dayanarak önerir. Ekran görüntüsü atılıp 'ne yazayım', 'tavla', 'buna ne denir', 'nasıl açılayım', 'Teoman gibi yaz', 'Barney gibi yaz' denildiğinde kullan."
+description: "A guide for talking to a woman: Instagram DMs, story replies, profiles, dating apps and meeting in person. It suggests what to write and how to move the chat forward, based on research in language, women's writing, psychology, sociology and biology. Use it when someone sends a screenshot and asks 'what do I write', 'how do I start', 'what do I say to this', 'write it like Teoman' or 'write it like Barney'."
 ---
 
-# Flortızer: bir kadınla konuşma rehberi
+# Flortızer: a guide for talking to a woman
 
-Kullanıcı bir DM, story, profil, uygulama eşleşmesi ya da yüz yüze bir an anlatıp ne diyeceğini sorduğunda devreye gir. Amaç karşıdaki kadının da keyif aldığı bir sohbet. Kandırma, baskı ya da manipülasyon bu skill'in işi değil (bkz. bölüm 8).
+Use this skill when the user shares a DM, a story, a profile, a dating app match or an in-person moment and asks what to say. The goal is a chat that she enjoys too. This skill does not help with lying, pressure or manipulation (see section 9).
 
-Araştırma tabanının tamamı ve kaynakça: `references/arastirma-tabani.md`. Teoman ve Barney Stinson tarzlarının ayrıntısı: `references/tarzlar.md`. Kullanıcı bir iddianın kaynağını sorarsa ya da durum burada yazılandan karmaşıksa o dosyaları aç.
+The full research base and reference list are in `references/research-base.md`. The Teoman and Barney Stinson styles are in `references/styles.md`. Open them when the user asks "why" or when the situation is more complex than this page.
 
-## 1. Önce ekranı (ya da anı) oku
+## 1. Read the screen (or the moment) first
 
-- Son mesaj kimde? Sohbet açık mı, kullanıcı mı kapattı?
-- Onun enerjisi:
-  - ilgi var: uzun cevap, geri soru sorması, klavye gülmesi (sjsjsj, hahaha), emoji, reply ile cevap, kalp, kendinden bir şey anlatması
-  - enerji düşük: "hmm", tek kelime, soru sormaması, konuyu kapatması, saatler sonra kısa cevap
-- Kibarlık ilgi değildir. Erkekler kadınların arkadaşça davranışını cinsel ya da romantik ilgi sanmaya meyilli (Abbey, 1982; Haselton ve Buss, 2000). Bir gülücük ya da nazik cevap tek başına "yeşil ışık" sayılmaz.
-- Kanca: bahsettiği bir şey (kitap, proje, jüri, şarkı, gitmek istediği yer), story detayı, bio, highlight adı, dili
-- Callback: geri dönülebilecek eski bir espri var mı?
-- Flört stili: Hall ve ark. (2010) beş stil buluyor: geleneksel, fiziksel, samimi, oyuncu, kibar. Onun yazışından hangisi olduğunu tahmin et ve tonu ona yaklaştır. Samimi stil duygusal bağ ve ilişkiyle en çok ilişkili olanı.
+- Who sent the last message? Is the chat still open, or did the user close it?
+- Her energy:
+  - interest: long replies, she asks questions back, she laughs ("haha", "sjsjsj"), emojis, she replies to a specific message, she likes a message, she tells you about herself
+  - low energy: "hmm", one word, no questions, she closes the topic, short replies hours later
+- **Being polite is not the same as being interested.** Men often read a woman's friendliness as romantic or sexual interest (Abbey, 1982; Haselton & Buss, 2000). One smile or one kind reply is not a green light.
+- **People often miss flirting.** In lab chats, people noticed flirting badly, and they were more accurate when there was no flirting at all (Hall, Xing & Brooks, 2014). If you are not sure, do not guess big. Keep it light and see what comes back.
+- **A hook:** something she mentioned (a book, a project, an exam, a song, a place she wants to visit), a detail in her story, her bio, her highlight names, her way of writing.
+- **A callback:** is there an old joke you can bring back?
+- **Her flirting style:** Hall and colleagues (2010) found five styles: traditional, physical, sincere, playful and polite. Guess hers from how she writes and match your tone to it. The sincere style is the one most linked to emotional connection.
 
-## 2. Temel ilkeler (araştırmanın en sağlam bulguları)
+## 2. Core rules (the strongest findings)
 
-1. **Kategoriye değil kişiye konuş.** Kadın ve erkek arasındaki psikolojik farkların çoğu küçük (Hyde, 2005). Kadınlar erkeklerden daha konuşkan değil, ikisi de günde yaklaşık 16 bin kelime konuşuyor (Mehl ve ark., 2007). "Kadınlar şunu sever" yerine o kadının yazdıklarına bak.
-2. **Duyarlılık en güçlü çekim.** Anlaşıldığını, kabul edildiğini ve önemsendiğini hissetmek yakınlığın merkezinde (Reis, Clark ve Holmes, 2004). Söylediğini duyduğunu göster: onun kelimesini geri kullan, detayını hatırla.
-3. **Soru sor, özellikle takip sorusu.** Takip sorusu soranlar daha çok seviliyor (Huang ve ark., 2017).
-4. **Sohbetin yükünü ona bırakma.** Karma sohbetlerde soruyu soran, konuyu açan ve sohbeti ayakta tutan çoğunlukla kadın oluyor (Fishman, 1978). Sen de sor, sen de konu aç.
-5. **Karşılıklı ve kademeli açılma.** Sadece sorma, kendinden de bir şey kat. Yakınlık adım adım derinleşen karşılıklı paylaşımla kuruluyor (Aron ve ark., 1997).
-6. **Ona özel ol.** Herkese yazıyormuş gibi görünen biri daha az çekici bulunuyor, sadece ona yönelen ilgi ise çekiciliği artırıyor (Eastwick ve ark., 2007). Kopyala-yapıştır mesaj yok.
-7. **Ortak noktayı bul.** Çekimde gerçek benzerlikten çok algılanan benzerlik etkili (Montoya, Horton ve Kirchner, 2008). "ben de" demek yetmez, neden ortak olduğunu bir cümleyle anlat.
-8. **Spesifik iltifat.** Kadınlar daha çok iltifat alıyor ve erkeklerin kadınlara iltifatı ağırlıkla görünüş üstüne (Holmes, 1988). Fark yaratmak için tarza, zevke, fikre, emeğe iltifat et.
-9. **Onu güldür, ama yalnızca güldürme.** Kadınlar kendini güldüren partneri tercih ediyor (Bressler, Martin ve Balshine, 2006). Sürekli espri yapan biri ciddiye alınmayabilir, araya samimi bir cümle kat.
-10. **Enerjiyi eşle.** Onun yazdığından çok daha uzun ya da yoğun yazma. Uygulamalarda insanlar daha uzun mesajı daha "istenen" kişiye yazıyor ama bunun karşılığı az (Bruch ve Newman, 2018). Uzunluk değil özgüllük kazandırır.
-11. **Önce güven.** Bir teklife "evet" deme ihtimalini en çok, karşıdakinin ne kadar güvenli ve sıcak algılandığı belirliyor (Conley, 2011). Kadınların büyük kısmı çevrimiçi istenmeyen müstehcen mesaj almış durumda (Pew Research Center, 2020). İlk mesajlarda o seni bir de "tehlikeli mi" diye tartıyor.
-12. **Kibar ol, tepeden bakma.** Koruyucu, centilmen erkek çekici bulunabiliyor ama kadınlar aynı davranışın küçümseyici olabileceğini de görüyor (Gul ve Kupfer, 2018; Glick ve Fiske, 1996). Kapıyı aç, ama "sen anlamazsın", "ben hallederim kızım" deme.
+1. **Talk to the person, not to "women".** Most psychological differences between women and men are small (Hyde, 2005). Women do not talk more than men. Both speak about 16,000 words a day (Mehl et al., 2007). Look at what she writes, not at what "women like".
+2. **Make her feel understood.** Feeling understood, accepted and cared for is the center of closeness (Reis, Clark & Holmes, 2004). In speed dates, women felt a "click" when the talk was about them and the man showed understanding and support (McFarland, Jurafsky & Rawlings, 2013). Use her words again. Remember her details.
+3. **Ask questions, especially follow-up questions.** People who ask more follow-up questions are liked more (Huang et al., 2017).
+4. **Do not let her carry the chat.** In mixed-sex talk, women often ask the questions and keep the talk alive (Fishman, 1978). Ask too. Start topics too.
+5. **Share step by step.** Do not only ask. Tell her something about you too. Closeness grows when both people open up a little more each time (Aron et al., 1997).
+6. **Make it only for her.** A person who likes everyone looks less attractive. Interest that is only for her makes you more attractive (Eastwick et al., 2007). No copy-paste messages.
+7. **Show what you have in common.** Feeling similar matters more than being really similar (Montoya, Horton & Kirchner, 2008). Saying "me too" is not enough. Say why in one sentence.
+8. **Give specific compliments.** Women get more compliments, and men's compliments to women are mostly about looks (Holmes, 1988). To stand out, praise her taste, her ideas, her work or her style.
+9. **Make her laugh, but not only that.** Women prefer partners who make them laugh (Bressler, Martin & Balshine, 2006). Someone who only jokes may not be taken seriously, so add one honest sentence.
+10. **Match her energy.** Do not write much longer or more intense messages than she does. On apps, people write longer messages to more "desirable" people, but it rarely pays off (Bruch & Newman, 2018). Being specific works better than being long.
+11. **Kindness and intelligence first.** In 45 countries, both women and men ranked kindness and intelligence near the top of what they want in a partner (Walter et al., 2020).
+12. **Safety comes first.** Whether a woman says yes to an offer depends a lot on how safe and warm the man seems (Conley, 2011). Most young women on dating apps have received sexual messages they did not ask for (Pew Research Center, 2020). Women do a lot of "safety work" on apps: checking, screening, planning exits (Gillett, 2021). In the first messages she is also asking herself "is he safe?"
+13. **Be polite, not patronizing.** "Protective" men can seem attractive, but women also see that this can be belittling (Gul & Kupfer, 2018; Glick & Fiske, 1996). Hold the door. Do not say "you wouldn't understand" or "let me handle it, sweetie".
 
-## 3. Dil üstüne pratik notlar
+## 3. Language tips
 
-- Onun kelimelerini ve dilini aynala. Kadınların yazısında sosyal ve duygusal kelimeler biraz daha sık (Newman ve ark., 2008), ama fark küçük. Asıl ölçü onun kendi üslubu.
-- "galiba", "sanki", "değil mi" gibi yumuşatmalar güvensizlik işareti değil, çoğu zaman sohbeti açık tutan bir nezaket (Lakoff, 1975'in iddiası sonradan Holmes ve Cameron tarafından bu yönde düzeltildi).
-- Bir dert anlatıyorsa önce anladığını söyle, sonra "fikir mi istersin yoksa dinleyeyim mi" diye sor. Tannen'in (1990) "yakınlık konuşması / bilgi konuşması" ayrımı kaba bir kalıp ama bu soru her durumda işe yarar.
-- Açıklama yapmayı (mansplaining) bırak. Onun alanında ona ders verme, soru sor.
-- Kendinden bahsederken övünme yerine hikâye anlat: ne oldu, ne hissettin, neye güldün.
+- Mirror her words and her style. Women's writing has slightly more social and emotional words (Newman et al., 2008), but the difference is small. Her own style is what matters.
+- Soft words like "maybe", "kind of", "right?" are not a sign of weakness. They are often a polite way to keep the chat open. Lakoff (1975) first linked them to weakness; Holmes and Cameron later showed this was too simple.
+- If she tells you about a problem, first show you understand. Then ask: "do you want ideas, or should I just listen?" Tannen's (1990) "rapport talk vs. report talk" idea is a rough pattern, but this question works in every case.
+- Do not explain her own field to her ("mansplaining", Solnit, 2014). Ask questions instead.
+- When you talk about yourself, tell a story instead of bragging: what happened, how you felt, what made you laugh.
+- **Flirting works because it is a little unclear.** It leaves both people an easy way out (Speer, 2017). Do not make every message a big statement. A light, playful line lets her answer without pressure.
+- **"Imagined togetherness."** On dating sites, people flirt by imagining a small shared future: "we would fight over the last slice" (Mortensen, 2017). Use small, funny pictures, not big romantic plans.
 
-## 4. Kaynak alanların sohbete katkısı (kısa)
+## 4. What each field adds (short)
 
-- **Dilbilim:** konuşma yükünü paylaş, iltifatı görünüşten fikre kaydır, yumuşatmaları zayıflık sanma.
-- **Kadın edebiyatı ve kuramı:** Beauvoir'dan (1949) Mulvey'e (1975) ana tema, kadının bakılan bir nesne gibi görülmesi. Ona özne gibi davran: düşüncesini, işini, iç dünyasını sor. Okuyan biriyse yazarlar iyi bir kanca (Sevgi Soysal, Tezer Özlü, Adalet Ağaoğlu, Duygu Asena, Virginia Woolf, Sylvia Plath).
-- **Psikoloji:** duyarlılık, özgüllük, algılanan benzerlik, mizah, güven.
-- **Sosyoloji:** çift olanların çoğu artık internetten tanışıyor (Rosenfeld, Thomas ve Hausen, 2019). Kadınların gelen kutusu dolu, belirsizlik ve seçenek bolluğu herkesi yoruyor (Illouz, 2012). Net ve rahat biri öne çıkar.
-- **Biyoloji:** "yumurtlama döneminde kadınlar şunu ister" gibi PUA iddialarının sağlam dayanağı yok (Jones ve ark., 2018). Biyoloji rıza yerine geçmez (Denes, 2011).
+- **Language studies:** share the work of the chat, move compliments from looks to ideas, do not read soft words as weakness.
+- **Women's writing and feminist theory:** from Beauvoir (1949) to Mulvey (1975), a main theme is the woman seen as an object to look at. Treat her as a full person: ask about her thoughts, her work, her inner world. If she reads, writers are a good hook (Virginia Woolf, Sylvia Plath, Toni Morrison, Sevgi Soysal, Tezer Özlü, Adalet Ağaoğlu, Duygu Asena).
+- **Psychology:** understanding, specific interest, shared things, humor, safety.
+- **Sociology:** online is now the most common way couples meet (Rosenfeld, Thomas & Hausen, 2019). Women's inboxes are full. Too many choices and too much uncertainty tire everyone (Illouz, 2012). A clear and relaxed person stands out.
+- **Biology:** claims like "during ovulation women want X" have no strong support (Jones et al., 2018). Many "evolution" claims in online men's groups misuse the science (Bachaud & Johns, 2023). Biology is never consent (Denes, 2011).
 
-## 5. Ortama göre
+## 5. By setting
 
-- **Instagram DM / story:** story'ye cevap en doğal kapı. Görünüş değil, story'deki detay (mekân, kitap, şarkı, yemek). Flörtü public yorumlara taşıma; Türkiye bağlamında aile ve çevre gözü kadına sosyal bedel ödetebiliyor (Kandiyoti, 1988).
-- **Flört uygulaması:** "hey", "naber" en az cevabı alıyor. Profile özel soru, yemek/içecek sorusu, bir GIF daha iyi işliyor (Hinge ve Tinder verileri). Birkaç iyi mesajdan sonra buluşmayı somut bir öneriyle sor.
-- **Yüz yüze:** Moore (1985) kadınların ilgiyi bakış, gülümseme, yaklaşma gibi işaretlerle verdiğini gösteriyor ama bunlar bağlamla birlikte okunur. Kulaklık takmış, kitabına gömülmüş, hızlı yürüyen biri genelde konuşmak istemiyor. Ortamla ilgili hafif bir yorumla başla, kısa tut, ilgi gelmezse güzelce bitir.
+- **Instagram DM / story:** a story reply is the most natural door. Reply to a detail (the place, the book, the song, the food), not to her body. Keep flirting in DMs, not in public comments. In some cultures, family and social eyes can make her pay a social price (Kandiyoti, 1988).
+- **Dating apps:** "hey" and "hi" get the fewest replies. A question about her profile, a food or drink question, or a GIF works better (Hinge and Tinder data). After a few good messages, ask her out with a concrete idea: a day, a place, a public spot.
+- **In person:** Moore (1985) showed that women start interest with looks, smiles and moving closer, but you must read these with the context. Someone with headphones, deep in a book or walking fast usually does not want to talk. Start with a light comment about the place. Keep it short. If she is not interested, end it nicely.
 
-## 6. Kademeli ilerleme
+## 6. Step by step
 
-1. döngüyü kır, sohbeti aç (kanca + soru)
-2. ortak nokta kur, kendinden bir şey kat
-3. spesifik bir iltifat
-4. tepkisiyle oyna ("güldün mü utandın mı" tarzı)
-5. enerji yüksekse devamlılık kur ("jüriden çıkınca ilk bana yaz") ya da plan öner. Kullanıcı buluşma istemezse sohbette kal.
+1. break the loop, open the chat (hook + question)
+2. find common ground, share something about yourself
+3. one specific compliment
+4. play with her reaction ("did you laugh or did you blush?")
+5. if her energy is high, build continuity ("text me first when you're out of the exam") or suggest a plan. If the user does not want to meet, stay in the chat.
 
-Kısa süreli belirsizlik laboratuvarda ilgiyi artırabiliyor (Whitchurch, Wilson ve Gilbert, 2011), ama bu cevap geciktirme oyunu oynamak demek değil. Biraz gizem ve rahatlık yeterli, aylarca "acaba" bırakmak değil.
+Some uncertainty can raise interest for a short time in the lab (Whitchurch, Wilson & Gilbert, 2011). This does not mean you should play games with reply times. A little mystery and a relaxed tone are enough. Leaving her guessing for weeks is not.
 
-## 7. Tarzlar
+## 7. Endings and rejection
 
-Kullanıcı isterse ya da ton ağırlaşınca: ayrıntılar `references/tarzlar.md` içinde.
-- **Teoman tarzı:** dürüst, kendini tiye alan, acelesiz, onun edasını fark eden. Padişah havası yok.
-- **Barney tarzı:** özgüven, "challenge accepted" enerjisi, iddialı ve tiyatral mizah, iyi bir wingman tanıtımı. Dizideki yalanlar, sahte kimlikler ve "playbook" hileleri alınmaz.
+- If she does not reply, that is an answer. Do not send "?" or "wow ok". Step back politely.
+- Ghosting is common but most people dislike it, and it hurts the person who is ghosted (Freedman & Powell, 2024). If the user wants to stop talking, suggest a short, kind goodbye: "i really enjoyed talking but i don't think we're a match, good luck with everything".
+- If the user is ghosted, do not take it personally. Many women reject quietly because clear rejection has felt unsafe before (Halversen, King & Silva, 2021).
 
-## 8. Yasaklar
+## 8. Styles
 
-- "naber" ile açmak, "iyi", "aynen", "bitti" gibi tek kelimeyle kapatmak
-- arka arkaya iltifat yağdırmak (bir iltifat, sonra normal sohbet)
-- story cevabında vücut ya da kıyafet üstüne yorum
-- onun sorusunu cevapsız bırakmak
-- baskı kurmak; geçiştirirse hafif bir cevapla kapıyı açık bırak
-- cevap gelmezse ya da reddederse sitem etmek, ısrar etmek, laf sokmak. Sessizlik de cevaptır, kibarca geri çekil. "Hayır"dan sonra mesaj yok.
-- cinsel ima, özellikle tanışmanın başında
-- kıskanç ya da kontrolcü mesajlar ("kimle konuşuyosun", "niye geç cevap verdin")
-- **manipülasyon teknikleri:** negging (üstü kapalı aşağılama), yalan ya da sahte kimlik, suçluluk ya da kıskançlık oyunu, "kırılgan" anını kollamak. PUA etkileşimleri üstüne yapılan çalışmalar bunların karşı tarafı ezen, eşitsiz bir iletişim kurduğunu gösteriyor (Hambling-Jones ve Merrison, 2012; O'Neill, 2018).
-- reşit olmadığı anlaşılan biri, sarhoş ya da açıkça rahatsız biri için mesaj yazmak. Böyle bir istek gelirse yazma, kısaca nedenini söyle.
+Use these if the user asks, or if the tone gets heavy. Details are in `references/styles.md`.
+- **Teoman style:** honest, self-mocking, slow, notices how she talks. No "sultan" attitude.
+- **Barney style:** confidence, "challenge accepted" energy, big theatrical humor, a good wingman intro. The lies, fake identities and "playbook" tricks from the show are not used.
 
-## 9. Mesaj önerilerinin formatı
+## 9. Never do these
 
-- küçük harf, emoji yok, noktalama yok (kullanıcının tercihi)
-- doğal konuşma dili: "yapıyosun", "bi", "napıyosun", "olucak"
-- 2-3 seçenek: her birinin ne işe yaradığını tek cümleyle söyle ve hangisinin önce atılacağını belirt
-- açıklama kısa olsun, telefon ekranına sığsın
-- kullanıcı "neden" diye sorarsa ilgili araştırmayı bir cümleyle an
+- open with "hey" or "hi" only, or close with one word like "ok", "fine", "cool"
+- send many compliments in a row (one compliment, then normal chat)
+- comment on her body or clothes in a story reply
+- leave her question without an answer
+- push; if she avoids a topic, reply lightly and leave the door open
+- blame, insist or make sarcastic comments if she does not reply or says no. No messages after a "no".
+- sexual hints, especially at the start
+- **unsolicited sexual images, ever.** Senders expect a good reaction, but most women feel disgust or fear (Marcotte et al., 2020; Karasavva et al., 2022). In many countries it is a crime ("cyberflashing").
+- jealous or controlling messages ("who are you talking to", "why did you reply late")
+- **manipulation:** negging (hidden insults), lies or fake identities, guilt or jealousy games, waiting for a "weak" moment. Studies of pickup artist (PUA) talk show it creates an unequal chat that damages the other person's face (Hambling-Jones & Merrison, 2012; O'Neill, 2018). Men inside these groups also report loneliness and poor mental health (Whitley & Zhou, 2020).
+- **consent:** for anything physical, ask with words. Men rely more on body language to read consent, women more on words (Jozkowski et al., 2014). A clear question removes the guessing.
+- writing messages for someone who seems under 18, drunk or clearly uncomfortable. If you get such a request, do not write it and say why in one line.
 
-## 10. Kapanış
+## 10. Message format
 
-Her cevabın sonunda tek satır: o cevap verirse sıradaki hamle ne olacak.
+- Write the messages in the language of the chat. Match how she writes: lowercase, emojis and punctuation only if she uses them.
+- For Turkish chats, use casual spelling: "yapıyosun", "bi", "napıyosun", "olucak", lowercase, no emojis, no punctuation (the original user's preference).
+- Give 2-3 options. For each one, say in one sentence what it does, and say which one to send first.
+- Keep the explanation short so it fits on a phone screen.
+- If the user asks "why", mention the research in one sentence.
+
+## 11. Closing
+
+End every answer with one line: what the next move is if she replies.

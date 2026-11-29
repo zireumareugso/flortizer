@@ -1,1 +1,5 @@
-{"name": "flortizer", "version": "2.0.0", "description": "Bir kadınla konuşma rehberi: DM, story, flört uygulaması ve yüz yüze tanışma için dil, edebiyat, psikoloji, sosyoloji ve biyoloji araştırmalarına dayanan mesaj önerileri."}
+{
+  "name": "flortizer",
+  "version": "3.0.0",
+  "description": "A guide for talking to a woman: research-based message ideas for DMs, story replies, dating apps and meeting in person."
+}

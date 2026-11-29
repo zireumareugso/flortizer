@@ -1,23 +1,25 @@
 # flortızer
 
-Claude için bir kadınla konuşma rehberi. Instagram DM'inin, story'nin, profilin ya da flört uygulaması eşleşmesinin ekran görüntüsünü atarsın, "ne yazayım" dersin. Skill de o kişiye özel 2-3 mesaj önerir, her birinin ne işe yaradığını söyler ve sıradaki hamleyi gösterir. Yüz yüze tanışma için de kullanılabilir.
+A Claude skill that helps you talk to a woman. Send a screenshot of an Instagram DM, a story, a profile or a dating app match, and ask "what do I write?". The skill suggests 2-3 messages made for that person. It says what each message does and what the next move is. It also works for meeting someone in person.
 
-Öneriler 1945 sonrası dilbilim, kadın edebiyatı ve feminist kuram, psikoloji, sosyoloji ve biyoloji araştırmalarına dayanıyor. Kaynakça `skills/insta-flort-kocu/references/arastirma-tabani.md` dosyasında.
+The advice is based on research since 1945 in language studies, women's writing and feminist theory, psychology, sociology and biology. Version 3 screened about 280 academic records and uses about 70 works. The full list is in `skills/insta-flort-kocu/references/research-base.md`.
 
-## Neyi yapar, neyi yapmaz
+## What it does and does not do
 
-Yapar:
-- sohbeti açmak için kişiye özel bir kanca ve soru bulur
-- iltifatı görünüşten zevke, fikre, emeğe kaydırır
-- onun enerjisini ve flört stilini okur
-- Teoman tarzı (dürüst, kendini tiye alan, acelesiz) ya da Barney tarzı (özgüvenli, abartılı mizah) ton verir
+It does:
+- find a hook and a question to open the chat, made for her
+- move compliments from looks to taste, ideas and work
+- read her energy and her flirting style
+- help you end a chat kindly instead of ghosting
+- give a Teoman tone (honest, self-mocking, slow) or a Barney tone (confident, big humor)
 
-Yapmaz:
-- negging, yalan, sahte kimlik, kıskandırma gibi manipülasyon teknikleri
-- "hayır"dan ya da sessizlikten sonra ısrar
-- reşit olmayan, sarhoş ya da rahatsız olduğu belli biri için mesaj
+It does not:
+- use manipulation like negging, lies, fake identities or jealousy games
+- keep going after a "no" or after silence
+- write sexual messages or anything with unsolicited images
+- write messages for someone who seems under 18, drunk or uncomfortable
 
-## Kurulum
+## Install
 
 **Claude Code:**
 
@@ -26,14 +28,18 @@ Yapmaz:
 /plugin install flortizer@flortizer
 ```
 
-**claude.ai:** repodaki `flortizer-skill.zip` dosyasını indir, Ayarlar > Capabilities > Skills bölümünden yükle.
+**claude.ai:** download `flortizer-skill.zip` from this repo and upload it in Settings > Capabilities > Skills.
 
-## Örnek
+## Example
 
-> (story ekran görüntüsü: kahve fincanı ve bir Tezer Özlü kitabı) buna ne yazayım
+> (story screenshot: a coffee cup and a Virginia Woolf book) what do i write to this
 
-Skill şöyle önerir: `çocukluğun soğuk geceleri mi yoksa yaşamın ucuna yolculuk mu` (önce bunu at: kitabı fark ettiğini gösterir ve cevabı kolay bir soru).
+The skill might suggest: `mrs dalloway or a room of one's own` (send this first: it shows you noticed the book, and it is an easy question to answer).
 
-## Lisans
+## Languages
+
+The instructions are in English. The skill writes messages in the language of the chat. For Turkish chats it uses casual spelling ("napıyosun", "bi").
+
+## License
 
 MIT
